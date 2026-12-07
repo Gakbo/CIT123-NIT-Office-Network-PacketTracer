@@ -3,7 +3,7 @@
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-8.2.1-1BA0D7?logo=cisco&logoColor=white)
 ![Network](https://img.shields.io/badge/Network-192.168.1.0%2F24-2E7D32)
 ![Wi-Fi](https://img.shields.io/badge/Wi--Fi-WPA2--PSK-6A1B9A)
-![draw.io](https://img.shields.io/badge/Design-draw.io-F08705?logo=diagramsdotnet&logoColor=white)
+![draw.io](https://img.shields.io/badge/Design-draw.io-F08705)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 The network of a small company called **NIT** ("Networking and IT services"), built in **Cisco Packet Tracer** and documented in **draw.io**. Ten employees with PCs share a printer. A single server gives every device its address (**DHCP**), resolves names (**DNS**) and hosts the company website at `www.nit.net` (**HTTP**). In the second task, a **wireless access point** lets three employees connect their laptops over WPA2 Wi-Fi.
